@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dizhu-skills",
+  "metadata": {"description": "头脑风暴 + PPT 制作 + 海报制作"},
+  "owner": {"name": "dizhu"},
+  "plugins": [{
+    "name": "dizhu-skills",
+    "description": "5 skills: think-first, idea-to-design, ppt-builder, ppt-deck-master, poster-maker",
+    "version": "1.0.0",
+    "source": "./"
+  }]
+}

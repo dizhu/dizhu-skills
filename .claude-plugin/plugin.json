@@ -1,0 +1,7 @@
+{
+  "name": "dizhu-skills",
+  "description": "地主的 Skill 合集：头脑风暴、PPT 制作大师、AI 海报制作大师",
+  "version": "1.0.0",
+  "author": {"name": "dizhu"},
+  "skills": "./.claude/skills"
+}
