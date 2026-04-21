@@ -7,7 +7,7 @@ AI PPT 生成器
 用法：
     # 1. 编辑 slides.json 定义每页的 prompt
     # 2. 运行生成
-    OFOX_API_KEY=sk-of-xxx python3 generate_deck.py
+    python3 generate_deck.py
 
     # 只生成指定范围
     python3 generate_deck.py --start 1 --end 5
@@ -129,8 +129,8 @@ def main():
     provider, api_key = detect_provider()
     if not provider:
         print("ERROR: 未设置 API key")
-        print("  export OFOX_API_KEY=sk-of-xxx")
-        print("  export OPENROUTER_API_KEY=sk-or-xxx")
+        print("  export IMAGE_API_KEY=your_key")
+        print("  export IMAGE_API_KEY=your_key")
         sys.exit(1)
 
     os.makedirs(args.output_dir, exist_ok=True)

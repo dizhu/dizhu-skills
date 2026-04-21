@@ -75,7 +75,7 @@ AI 无法 100% 还原真实产品照片。三种应对策略：
 
 自带 `scripts/generate_poster.py`：
 
-    OFOX_API_KEY=sk-of-xxx python3 scripts/generate_poster.py --prompt prompt.txt -o poster.png
+    python3 scripts/generate_poster.py --prompt prompt.txt -o poster.png
     python3 scripts/generate_poster.py --text "生成一张..." -o poster.png --size 1080x1080
 
 自动检测 Ofox/OpenRouter，成本约 ¥0.1-0.3/张。

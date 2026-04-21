@@ -222,7 +222,7 @@ Skill 自带 `scripts/generate_deck.py`，直接可用：
     cp scripts/slides.example.json scripts/slides.json
 
     # 2. 生成全部页
-    OFOX_API_KEY=sk-of-xxx python3 scripts/generate_deck.py
+    python3 scripts/generate_deck.py
 
     # 3. 只生成第 1-5 页
     python3 scripts/generate_deck.py --start 1 --end 5

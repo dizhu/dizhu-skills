@@ -140,7 +140,7 @@ grep 扫描禁用词（见 `references/写作原则.md`），确保零正文命�
 **技术栈**：
 
 模型：   Nano Banana Pro (google/gemini-3-pro-image-preview)
-API：    Ofox (api.ofox.ai) 或 OpenRouter (openrouter.ai)
+API：    Ofox 或 OpenRouter
 组装：   python-pptx (JPG → 16:9 PPTX)
 成本：   ~¥0.15/页
 
@@ -152,7 +152,7 @@ Skill 自带 `scripts/generate_deck.py`，直接可用：
     cp scripts/slides.example.json scripts/slides.json
 
     # 2. 生成全部页（Ofox 无需 VPN）
-    OFOX_API_KEY=sk-of-xxx python3 scripts/generate_deck.py
+    python3 scripts/generate_deck.py
 
     # 3. 只重跑某一页
     rm scripts/output/slide_03.jpg && python3 scripts/generate_deck.py --start 3 --end 3

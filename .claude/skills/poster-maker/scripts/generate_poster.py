@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 AI 海报生成器。用法：
-  OFOX_API_KEY=sk-of-xxx python3 generate_poster.py --prompt prompt.txt -o poster.png
-  OFOX_API_KEY=sk-of-xxx python3 generate_poster.py --text "生成一张..." -o poster.png --size 1080x1080
+  python3 generate_poster.py --prompt prompt.txt -o poster.png
+  python3 generate_poster.py --text "生成一张..." -o poster.png --size 1080x1080
 """
 import json, base64, os, sys, argparse, urllib.request
 
@@ -27,7 +27,7 @@ def main():
     prompt = open(args.prompt).read() if args.prompt else args.text
     if not prompt: print("ERROR: --prompt or --text required"); sys.exit(1)
     api_key = os.environ.get("OFOX_API_KEY") or os.environ.get("OPENROUTER_API_KEY")
-    if not api_key: print("ERROR: set OFOX_API_KEY"); sys.exit(1)
+    if not api_key: print("ERROR: set IMAGE_API_KEY (Ofox or OpenRouter key)"); sys.exit(1)
     print(f"Size: {args.size} | Generating...",flush=True)
     img = generate(prompt, args.size, api_key)
     with open(args.output,"wb") as f: f.write(img)

@@ -68,11 +68,7 @@ STYLE = """你是一名顶级PPT设计师。请生成一张16:9比例的专业�
 ## API 配置
 
 # Ofox（无需 VPN）
-export OFOX_API_KEY=sk-of-xxx
-# 端点：https://api.ofox.ai/v1/images/generations
 # 模型：google/gemini-3-pro-image-preview
 
 # OpenRouter（需 VPN）
-export OPENROUTER_API_KEY=sk-or-xxx
-# 端点：https://openrouter.ai/api/v1/chat/completions
 # 模型：google/gemini-3-pro-image-preview
